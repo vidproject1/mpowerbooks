@@ -10,7 +10,7 @@
     "electron:dev": "concurrently -k \"vite\" \"wait-on http://localhost:5173 && node electron/launch-dev.cjs\"",
     "build:exe": "vite build && electron-builder --win nsis",
     "build:installer": "vite build && electron-builder --win nsis",
-    "build:mac": "vite build && electron-builder --mac dmg zip"
+    "build:mac": "vite build && electron-builder --mac dmg zip --publish never"
   },
   "build": {
     "appId": "com.mpoweraccounting.mpowerbooks",
