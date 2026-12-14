@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build & Installer Outputs
+dist/
+release/
+
+# Local Desktop Database / OS Files
+*.db
+*.sqlite
+mpowerbooks-db.json
+.DS_Store
+Thumbs.db
+
+# Environment & Tooling
+.env
+.env.local
+.env.*.local
+.vercel
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
